@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-02-04T23:12:45.980Z",
+  "path": "/api/patients",
+  "status": 404,
+  "error": "Not Found",
+  "requestId": "7aa8fe56-2"
+}

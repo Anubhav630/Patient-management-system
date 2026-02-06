@@ -1,0 +1,170 @@
+[
+  {
+    "id": "123e4567-e89b-12d3-a456-426614174000",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-06-15"
+  },
+  {
+    "id": "123e4567-e89b-12d3-a456-426614174001",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "address": "456 Elm St, Shelbyville",
+    "dateOfBirth": "1990-09-23"
+  },
+  {
+    "id": "123e4567-e89b-12d3-a456-426614174002",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "address": "789 Oak St, Capital City",
+    "dateOfBirth": "1978-03-12"
+  },
+  {
+    "id": "123e4567-e89b-12d3-a456-426614174003",
+    "name": "Bob Brown",
+    "email": "bob.brown@example.com",
+    "address": "321 Pine St, Springfield",
+    "dateOfBirth": "1982-11-30"
+  },
+  {
+    "id": "123e4567-e89b-12d3-a456-426614174004",
+    "name": "Emily Davis",
+    "email": "emily.davis@example.com",
+    "address": "654 Maple St, Shelbyville",
+    "dateOfBirth": "1995-02-05"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174005",
+    "name": "Michael Green",
+    "email": "michael.green@example.com",
+    "address": "987 Cedar St, Springfield",
+    "dateOfBirth": "1988-07-25"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174006",
+    "name": "Sarah Taylor",
+    "email": "sarah.taylor@example.com",
+    "address": "123 Birch St, Shelbyville",
+    "dateOfBirth": "1992-04-18"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174007",
+    "name": "David Wilson",
+    "email": "david.wilson@example.com",
+    "address": "456 Ash St, Capital City",
+    "dateOfBirth": "1975-01-11"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174008",
+    "name": "Laura White",
+    "email": "laura.white@example.com",
+    "address": "789 Palm St, Springfield",
+    "dateOfBirth": "1989-09-02"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174009",
+    "name": "James Harris",
+    "email": "james.harris@example.com",
+    "address": "321 Cherry St, Shelbyville",
+    "dateOfBirth": "1993-11-15"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174010",
+    "name": "Emma Moore",
+    "email": "emma.moore@example.com",
+    "address": "654 Spruce St, Capital City",
+    "dateOfBirth": "1980-08-09"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174011",
+    "name": "Ethan Martinez",
+    "email": "ethan.martinez@example.com",
+    "address": "987 Redwood St, Springfield",
+    "dateOfBirth": "1984-05-03"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174012",
+    "name": "Sophia Clark",
+    "email": "sophia.clark@example.com",
+    "address": "123 Hickory St, Shelbyville",
+    "dateOfBirth": "1991-12-25"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174013",
+    "name": "Daniel Lewis",
+    "email": "daniel.lewis@example.com",
+    "address": "456 Cypress St, Capital City",
+    "dateOfBirth": "1976-06-08"
+  },
+  {
+    "id": "223e4567-e89b-12d3-a456-426614174014",
+    "name": "Isabella Walker",
+    "email": "isabella.walker@example.com",
+    "address": "789 Willow St, Springfield",
+    "dateOfBirth": "1987-10-17"
+  },
+  {
+    "id": "f8a06a7b-8130-442e-ac01-326d5160a519",
+    "name": "John Doe with billing account",
+    "email": "test_billing_account@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "2f9c6f97-dec5-4c60-8f0e-13703e722220",
+    "name": "John Doe with billing account",
+    "email": "test_billing4_account@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "d99f3ade-5b39-4b0b-8335-cbe299be1bfd",
+    "name": "John Doe with billing account",
+    "email": "test5_billing4_account@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "ae599843-efd6-4a94-aefd-78439dbfd764",
+    "name": "John Doe with billing account",
+    "email": "John@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "6d5f5044-6aca-4052-95bd-aec8a3c79359",
+    "name": "John Doe with billing account",
+    "email": "JohnDoe@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "9130bb98-4297-47b3-bd79-c066c01eedf8",
+    "name": "Ayush",
+    "email": "ayush@example.com",
+    "address": "123 main",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "8ac51403-b8f1-44a0-aee0-68fbb88928ba",
+    "name": "John Doe with billing account",
+    "email": "test_billing_account1244@example.com",
+    "address": "123 main street",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "51bb96d7-a05a-4f19-a20f-f9ef1613df2f",
+    "name": "John Doe kafka test",
+    "email": "kafka_test@example.com",
+    "address": "123 main street",
+    "dateOfBirth": "1995-09-09"
+  },
+  {
+    "id": "dcb98efe-51dc-4216-bdab-9841b69a0f5c",
+    "name": "John Doe retest",
+    "email": "kafka_retest@example.com",
+    "address": "123 main street",
+    "dateOfBirth": "1995-09-09"
+  }
+]
